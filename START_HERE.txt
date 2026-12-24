@@ -1,0 +1,29 @@
+ANIKET PATIL — WINDOWS XP PORTFOLIO
+
+START HERE
+1. Extract this ZIP.
+2. Install Node.js LTS.
+3. Open this folder in VS Code.
+4. Run: npm install
+5. Run: npm run dev
+6. Open the local URL printed in the terminal.
+
+BUILD FOR DEPLOYMENT
+Run: npm run build
+Upload the generated dist folder to Netlify, or connect the repository to Netlify and set the build command to `npm run build` and publish directory to `dist`.
+
+EMAIL CONTACT FORM
+The project includes the EmailJS credentials you provided in .env.local.
+For a GitHub/Netlify deployment, add these same values as build environment variables:
+VITE_EMAILJS_SERVICE_ID
+VITE_EMAILJS_TEMPLATE_ID
+VITE_EMAILJS_PUBLIC_KEY
+
+PROFILE PHOTO
+A temporary initials/avatar graphic is used because your own portrait was not attached in this chat. Replace src/assets/aniket-avatar.svg with your photo and update imports if you use a different filename.
+
+PROJECT OWNERSHIP
+Worker GO links to the repository under JayeshPatil163. Confirm the exact collaboration/ownership description before publishing it as solely your work.
+
+CONTENT
+The portfolio uses the resume you uploaded. The Scalable Order Ingestion System year is set to 2027 as specified in your earlier instructions.

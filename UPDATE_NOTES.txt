@@ -1,0 +1,34 @@
+ANIKET PATIL — WINDOWS XP PORTFOLIO
+LATEST FIX PACKAGE — 24 DECEMBER 2026
+
+CHANGES
+1. GitHub and LinkedIn desktop icons open the correct profile in a new browser tab with one click.
+2. GitHub and LinkedIn links in My Computer and the Start menu also open directly in a new tab.
+3. Blog opens a new Windows XP-style Developer Journal window instead of opening an email link or a blank browser window.
+4. Blog Posts inside My Computer opens the same Developer Journal.
+5. Internet Explorer remains an in-app browser and opens Bing by default.
+6. Existing Windows XP layout, wallpaper, taskbar, window behavior and sound hook are preserved.
+
+RUN
+1. Extract the ZIP.
+2. Open the extracted project folder in VS Code.
+3. Run: npm install
+4. Run: npm run dev
+5. Open the local URL printed in the terminal.
+
+BUILD
+Run: npm run build
+
+NOTES
+- Desktop shortcuts follow Windows XP behavior: most application icons open on double-click; GitHub and LinkedIn are intentionally one-click shortcuts.
+- The Developer Journal is portfolio content inside the desktop environment, not an external published blog.
+- Keep .env.local private. Do not commit it to a public Git repository.
+
+
+CONTACT FIX — 24 DECEMBER 2026
+1. Added the missing /contact route used by the mobile Contact tile.
+2. My Computer > Contact Me now opens the Windows XP contact form with one click.
+3. Centralized EmailJS submission and included name, email, title, time, message, from_name, from_email, and reply_to template parameters.
+4. Added clearer send errors and a direct email fallback.
+5. For Vercel, configure VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, and VITE_EMAILJS_PUBLIC_KEY in Project Settings > Environment Variables, then redeploy.
+6. Confirm the EmailJS template recipient is patilaniket7757@gmail.com and allow the deployed domain in EmailJS security settings.

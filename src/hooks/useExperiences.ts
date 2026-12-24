@@ -1,0 +1,8 @@
+export const portfolioExperiences = [
+  { $id: 'pmis', role: 'Software Engineer Intern', company: 'PMIS Business Analytics Pvt Ltd', start_date: 'Feb 2025', end_date: 'Aug 2025', description: 'Contributed to live business analytics projects focused on data-driven web application development, core logic implementation, project coordination, and backend MySQL database management.', skills: ['Web Development', 'MySQL', 'Backend Development'], is_current: false, experience_type: 'work', display_order: 0 },
+  { $id: 'elite', role: 'Python Developer Intern', company: 'Elite Softwares', start_date: 'Dec 2024', end_date: 'Feb 2025', description: 'Trained in Python and Django for full-stack web development and worked on client projects. Designed and developed a school website using Django, HTML, CSS, and Bootstrap.', skills: ['Python', 'Django', 'HTML', 'CSS', 'Bootstrap'], is_current: false, experience_type: 'work', display_order: 1 },
+  { $id: 'operand', role: 'Software Engineer Intern', company: 'Operand Technologies & IT Solutions', start_date: 'Jul 2022', end_date: 'Sep 2022', description: 'Worked on a ride-hailing application with real-time booking, driver matching, and fare calculation features. Built backend services using Java and integrated secure APIs.', skills: ['Java', 'Backend Development', 'REST APIs'], is_current: false, experience_type: 'work', display_order: 2 }
+];
+export const useExperiences = () => ({ data: portfolioExperiences, isLoading: false });
+export const useCurrentExperience = () => ({ data: null, isLoading: false });
+export const useExperiencesByType = (type) => ({ data: portfolioExperiences.filter(e => e.experience_type === type), isLoading: false });
